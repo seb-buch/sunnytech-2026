@@ -13,7 +13,7 @@
 		{
 			label: 'Feedback',
 			icon: 'fa-comments',
-			url: 'https://openfeedback.io/SRRLTK2p7mBWUfvuRudl/2026-06-26/1171002'
+			url: 'https://openfeedback.io/sunnytech2026/2026-07-03/cmm53jvdy00de01nsd11lqmpe'
 		},
 		{
 			label: 'Repo démo (KrabsVault)',
