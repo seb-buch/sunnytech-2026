@@ -13,8 +13,6 @@
 </Slide>
 
 <style>
-	@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
-
 	.section-title {
 		display: flex;
 		flex-direction: column;

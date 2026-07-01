@@ -1,6 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+@import './fonts/fonts.css';
 
 :root {
+	--slyd-main-font: 'Nunito Sans';
 	--slyd-headings-font: 'Poppins', sans-serif;
 	--slyd-headings-font-weight: 700;
 	--slyd-base-font-size: 36px;

@@ -2,6 +2,7 @@
 	import background from '$lib/assets/images/spongebob-transition-background.jpeg';
 
 	import '$lib/assets/theme-sunnytech.css';
+	import '$lib/assets/fontawesome/css/all.min.css';
 
 	const links = [
 		{
@@ -29,7 +30,6 @@
 
 <svelte:head>
 	<title>Passkeys – Sunny Tech 2026</title>
-	<script src="https://kit.fontawesome.com/b8d279694e.js" crossorigin="anonymous"></script>
 </svelte:head>
 
 <div class="page" style="background-image: url({background})">

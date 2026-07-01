@@ -83,8 +83,6 @@
 </Slide>
 
 <style>
-	@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
-
 	.scene {
 		position: absolute;
 		inset: 0;
