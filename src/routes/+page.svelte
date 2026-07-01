@@ -30,7 +30,7 @@
 	import GoodnightSlide from '$lib/story/GoodnightSlide.svelte';
 	import MfaNotWorkingSlide from '$lib/story/MfaNotWorkingSlide.svelte';
 
-	import '$lib/assets/theme-breizhcamp.css';
+	import '$lib/assets/theme-sunnytech.css';
 	import '$lib/assets/additional.css';
 
 	import PasskeyTypes from '$lib/conclusion/PasskeyTypes.svelte';

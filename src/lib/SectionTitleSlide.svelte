@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { Slide, SpeakerNotes } from '@seb-buch/slyd';
-	import background from '$lib/assets/images/background-title.png';
+	import background from '$lib/assets/images/background-title.webp';
 
 	type Props = {
 		title: string;

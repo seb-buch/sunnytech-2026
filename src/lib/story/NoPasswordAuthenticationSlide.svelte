@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Slide, SpeakerNotes } from '@seb-buch/slyd';
-	import backgroundImage from '$lib/story/images/no_password_authentication.png';
+	import backgroundImage from '$lib/story/images/no_password_authentication.webp';
 </script>
 
 <Slide {backgroundImage} backgroundSize="cover">

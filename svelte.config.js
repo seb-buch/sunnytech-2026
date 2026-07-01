@@ -9,7 +9,7 @@ const config = {
 	kit: {
 		adapter: adapter({ fallback: '404.html' }),
 		paths: {
-			base: '/breizhcamp2026-passkeys'
+			base: '/sunnytech-2026'
 		}
 	}
 };

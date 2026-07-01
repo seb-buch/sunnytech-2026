@@ -1,13 +1,13 @@
 <script lang="ts">
 	import background from '$lib/assets/images/spongebob-transition-background.jpeg';
 
-	import '$lib/assets/theme-breizhcamp.css';
+	import '$lib/assets/theme-sunnytech.css';
 
 	const links = [
 		{
 			label: 'Slides',
 			icon: 'fa-display',
-			url: 'https://seb-buch.github.io/breizhcamp2026-passkeys'
+			url: 'https://seb-buch.github.io/sunnytech-2026'
 		},
 		{
 			label: 'Feedback',
@@ -22,20 +22,20 @@
 		{
 			label: 'Repo présentation',
 			icon: 'fa-brands fa-github',
-			url: 'https://github.com/seb-buch/breizhcamp2026-passkeys'
+			url: 'https://github.com/seb-buch/sunnytech-2026'
 		}
 	];
 </script>
 
 <svelte:head>
-	<title>Passkeys – BreizhCamp 2026</title>
+	<title>Passkeys – Sunny Tech 2026</title>
 	<script src="https://kit.fontawesome.com/b8d279694e.js" crossorigin="anonymous"></script>
 </svelte:head>
 
 <div class="page" style="background-image: url({background})">
 	<div class="header">
 		<h1>Passkeys</h1>
-		<p class="subtitle">BreizhCamp 2026 — Sébastien Buchoux</p>
+		<p class="subtitle">Sunny Tech 2026 — Sébastien Buchoux</p>
 	</div>
 
 	<div class="grid">

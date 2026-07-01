@@ -2,9 +2,9 @@
 	import { QRCode, Slide, SpeakerNotes } from '@seb-buch/slyd';
 	import photo from '$lib/assets/images/sebastien-buchoux.jpg';
 	import onepointLogo from '$lib/assets/images/onepoint_logo.png';
-	import background from '$lib/assets/images/background-title.png';
+	import background from '$lib/assets/images/background-title.webp';
 
-	const url = 'https://seb-buch.github.io/breizhcamp2026-passkeys/links';
+	const url = 'https://seb-buch.github.io/sunnytech-2026/links';
 </script>
 
 <Slide backgroundImage={background} backgroundSize="cover">

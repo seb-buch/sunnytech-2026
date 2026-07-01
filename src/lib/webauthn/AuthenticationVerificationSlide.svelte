@@ -6,7 +6,7 @@
 	const location = 'server';
 	const rowID = 7;
 	const colMove = '2-3';
-	const highlightedLines = '3-6|8|11-36|12|13|14|15|17|19|3,21,29|22|23-25|26-27|28';
+	const highlightedLines = '3-6|8|11-36|12|13|14|15|17|19|3,21,29|22|23-25|26-27|28|21-29|31-34|36';
 </script>
 
 <AuthenticationCodeSlide

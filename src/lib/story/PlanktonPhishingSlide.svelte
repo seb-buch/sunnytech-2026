@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Slide, SpeakerNotes } from '@seb-buch/slyd';
-	import scene from '$lib/story/images/plankton-phishing_mask.png';
+	import scene from '$lib/story/images/plankton-phishing_mask.webp';
 	import { type Snippet } from 'svelte';
 
 	type Props = {

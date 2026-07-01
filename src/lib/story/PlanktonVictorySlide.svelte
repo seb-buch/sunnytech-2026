@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Slide, SpeakerNotes } from '@seb-buch/slyd';
-	import backgroundImage from '$lib/story/images/plankton-victory.png';
+	import backgroundImage from '$lib/story/images/plankton-victory.webp';
 </script>
 
 <Slide {backgroundImage} backgroundSize="cover">

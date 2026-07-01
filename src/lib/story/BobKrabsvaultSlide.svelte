@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { Slide, SpeakerNotes } from '@seb-buch/slyd';
-	import scene from '$lib/story/images/bob_working.png';
-	import emailNotification from '$lib/story/images/bob_email-notification.png';
-	import bobKrabsvault from '$lib/story/images/bob_krabsvault.png';
+	import scene from '$lib/story/images/bob_working.webp';
+	import emailNotification from '$lib/story/images/bob_email-notification.webp';
+	import bobKrabsvault from '$lib/story/images/bob_krabsvault.webp';
 	import { type Snippet } from 'svelte';
 
 	type Props = {

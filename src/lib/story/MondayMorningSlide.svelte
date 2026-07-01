@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Slide, SpeakerNotes } from '@seb-buch/slyd';
-	import backgroundImage from '$lib/story/images/monday_morning.png';
+	import backgroundImage from '$lib/story/images/monday_morning.webp';
 	import { fly } from 'svelte/transition';
 
 	type Props = {

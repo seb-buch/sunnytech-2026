@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { Slide, SpeakerNotes } from '@seb-buch/slyd';
 
-	import background from '$lib/assets/images/background-title.png';
-	import logo from '$lib/assets/images/breizhcamp-logo-2026.svg';
+	import background from '$lib/assets/images/background-title.webp';
+	import logo from '$lib/assets/images/logo_conference.svg';
 </script>
 
 <Slide backgroundImage={background} backgroundSize="cover">
@@ -13,7 +13,8 @@
 		</h1>
 		<p class="speaker">Sébastien Buchoux</p>
 		<p class="event">
-			<img src={logo} alt="BreizhCamp 2026" />
+			<img src={logo} alt="Sunny Tech 2026" />
+			Sunny Tech
 			2026
 		</p>
 	</div>
@@ -64,9 +65,9 @@
 			margin: 5em 0 0;
 
 			img {
-				height: 2em;
+				height: 100px;
 				position: relative;
-				top: 15px;
+				top: 40px;
 				margin-right: 0.1em;
 			}
 		}
