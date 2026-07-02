@@ -1,0 +1,15 @@
+{
+	"authenticatorAttachment": "platform",
+	"clientExtensionResults": {},
+	"id": "bj0CntVC0BSfv672WTQWHLS6RCvhOpzWY3Mdiirr_zw",
+	"rawId": "bj0CntVC0BSfv672WTQWHLS6RCvhOpzWY3Mdiirr_zw",
+	"response": {
+		"attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YVikFl4qKBGIGhaof3yOj5CEbNAoNi...",
+		"authenticatorData": "Fl4qKBGIGhaof3yOj5CEbNAoNi-77RI5orwJcjMjAwdFAAAAAK3OAAI1vMYKZIsLJf...",
+		"clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiYlpyZGY0LXdfOFV0c...",
+		"publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJRPlC_CfTLyArY0_S9a1eTA13Cd2YLsddbGRwM...",
+		"publicKeyAlgorithm": -7,
+		"transports": ["internal"]
+	},
+	"type": "public-key"
+}

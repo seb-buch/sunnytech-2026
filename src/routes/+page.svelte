@@ -44,6 +44,18 @@
 	import PlanktonVictorySlide from '$lib/story/PlanktonVictorySlide.svelte';
 	import PhishingEmailMFASlide from '$lib/story/PhishingEmailMFASlide.svelte';
 	import PhishingEmailPasskeysSlide from '$lib/story/PhishingEmailPasskeysSlide.svelte';
+	import RegistrationOptionsRequestSlide
+		from '$lib/webauthn/RegistrationOptionsRequestSlide.svelte';
+	import RegistrationOptionsCreatedSlide
+		from '$lib/webauthn/RegistrationOptionsCreatedSlide.svelte';
+	import RegistrationPasskeyCreatedSlide
+		from '$lib/webauthn/RegistrationPasskeyCreatedSlide.svelte';
+	import AuthenticationOptionsRequestSlide
+		from '$lib/webauthn/AuthenticationOptionsRequestSlide.svelte';
+	import AuthenticationOptionsCreatedSlide
+		from '$lib/webauthn/AuthenticationOptionsCreatedSlide.svelte';
+	import AuthenticationPasskeyRetrievedSlide
+		from '$lib/webauthn/AuthenticationPasskeyRetrievedSlide.svelte';
 </script>
 
 <svelte:head>
@@ -98,15 +110,21 @@
 	<SectionTitleSlide title="1. Enregistrement d'une passkey" />
 	<BobKrabsvaultSlide securityLevel="passkey" screen="krabsvault" />
 	<RegistrationFlowSlide />
+	<RegistrationOptionsRequestSlide/>
 	<RegistrationOptionsCreationSlide />
+	<RegistrationOptionsCreatedSlide/>
 	<RegistrationPasskeyCreationSlide />
+	<RegistrationPasskeyCreatedSlide/>
 	<RegistrationVerificationSlide />
 
 	<SectionTitleSlide title="2. Authentification avec une passkey" />
 	<BobKrabsvaultSlide securityLevel="passkey" screen="krabsvault" />
 	<AuthenticationFlowSlide />
+	<AuthenticationOptionsRequestSlide/>
 	<AuthenticationOptionsCreationSlide />
+	<AuthenticationOptionsCreatedSlide/>
 	<AuthenticationPasskeyGetSlide />
+	<AuthenticationPasskeyRetrievedSlide/>
 	<AuthenticationVerificationSlide />
 
 	<MondayMorningSlide legend="On est lundi (vraiment !), Bob est content ..." />

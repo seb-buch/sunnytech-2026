@@ -1,0 +1,31 @@
+{
+	"rp": {
+		"name": "KrabsVault",
+		"id": "krabsvault.com"
+	},
+	"user": {
+		"id": "cj9q7WBdCiTnlQLIb7YhS2WyoJnq3Jjva0VrdlGEkZRP6f1PQWXG6nWASq0tcraCpi4Bd5DqfJZ_DfYCOcMDFw",
+		"name": "bob",
+		"displayName": "SpongeBob SquarePants"
+	},
+	"challenge": "jfGgypC4uITac_gAEDa0yQ32XQht-Iu-eYeLyA4R4D5jwuxR3YWt2gCIcXFVjm7fvHgS6SZWkvtGxfr8RQF8iQ",
+	"pubKeyCredParams": [
+		{
+			"type": "public-key",
+			"alg": -7 // Acceptable algorithms: -7 = ES256, -257 = RS256, ...
+		} // ...
+	],
+	"timeout": 60000, // UX hint to complete the operation in 60 seconds
+	"excludeCredentials": [ // Do not (re)create existing key
+		{
+			"id": "aQSdGoKl65xR07eTpLxdTNqQYCdwhw043uW55lUBHyo",
+			"type": "public-key"
+		} // ...
+	],
+	"authenticatorSelection": { // Create a Passkey
+		"residentKey": "required",
+		"requireResidentKey": true,
+		"userVerification": "preferred"
+	},
+	"attestation": "none" // Be loose with the authenticator provenance
+}

@@ -1,4 +1,4 @@
-.pointer.fragment {
+.pointer {
 	position: absolute;
 	transform: translate(-50%, -100%);
 
@@ -14,7 +14,7 @@
 		top: 670px;
 	}
 
-	&.col2-3 {
+	&.col2-3, &.col2 {
 		left: 940px;
 
 		&.revealed {

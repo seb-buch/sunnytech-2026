@@ -7,7 +7,7 @@
 	import { Slide, SpeakerNotes, VerticalSpacer } from '@seb-buch/slyd';
 
 	const documentSize = 256;
-	const plainMessage = 'Salut, Je suis à BreizhCamp 2026 !';
+	const plainMessage = 'Salut, Je suis à Sunny Tech 2026 !';
 	const cipherMessage = 'AWSzCjRcZ5fKYol9DKozQdVNpX4fxArYS6RtH78KoL4';
 </script>
 

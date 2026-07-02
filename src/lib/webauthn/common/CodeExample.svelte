@@ -5,7 +5,7 @@
 	type CodeProps = {
 		children: Snippet;
 		highlightedLines?: string;
-		location?: 'server' | 'browser';
+		location?: 'server' | 'browser' | 'dto';
 		description?: string;
 	};
 
@@ -15,6 +15,26 @@
 		highlightedLines = '',
 		description = 'Passkey'
 	}: CodeProps = $props();
+
+	function getLanguage(location: 'server' | 'browser' | 'dto') {
+		if (location === 'server') {
+			return 'py';
+		} else if (location === 'browser') {
+			return 'ts';
+		} else {
+			return 'json';
+		}
+	}
+
+	function getLocationDescription(location: 'server' | 'browser' | 'dto') {
+		if (location === 'server') {
+			return 'Serveur';
+		} else if (location === 'browser') {
+			return 'Navigateur';
+		} else {
+			return 'Échange serveur <-> navigateur';
+		}
+	}
 </script>
 
 <div class="code-container fragment">
@@ -22,17 +42,19 @@
 		<p>
 			{description}
 			&ndash;
-			{location === 'server' ? 'Serveur' : 'Navigateur'}
+			{getLocationDescription(location)}
 			&ndash;
 			{#if location === 'server'}
 				Python <i class="fa-brands fa-python"></i>
-			{:else}
+			{:else if location === 'browser'}
 				Typescript <i class="fa-brands fa-typescript"></i>
+			{:else}
+				JSON <i class="fa-brands fa-json"></i>
 			{/if}
 		</p>
 		<Code
 			{highlightedLines}
-			lang={location === 'server' ? 'py' : 'ts'}
+			lang={getLanguage(location)}
 			theme="github-light-high-contrast"
 			showLineNumbers
 		>

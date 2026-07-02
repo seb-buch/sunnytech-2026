@@ -42,7 +42,7 @@
 		description?: string;
 		location?: 'server' | 'browser';
 		rowID?: number;
-		colMove?: '2-3' | '3-2';
+		colMove?: '2-3' | '3-2' | '2';
 	};
 
 	const {
@@ -74,9 +74,15 @@
 
 	<div class="flow-diagram-container">
 		<FlowDiagram useFragment={false} {flowDiagram} diagramStyle={{ stepHeight: 38 }} />
-		<div class="fragment custom pointer row-{rowID} col{colMove}">
+		{#if colMove.indexOf("-") > 0}
+			<div class="fragment custom pointer row-{rowID} col{colMove}">
 			<i class="fa fa-2x fa-location-dot"></i>
 		</div>
+			{:else }
+			<div class="pointer row-{rowID} col{colMove}">
+				<i class="fa fa-2x fa-location-dot"></i>
+			</div>
+			{/if}
 	</div>
 	<CodeExample {highlightedLines} {description} {location}>
 		{codeSnippet}

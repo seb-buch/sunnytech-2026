@@ -5,8 +5,8 @@
 	const description = 'Création de la passkey';
 	const location = 'browser';
 	const rowID = 2;
-	const colMove = '3-2';
-	const highlightedLines = '1|3-6|4|5|8-15|9|10|11-14|17-20|18|19';
+	const colMove = '2';
+	const highlightedLines = '1-3,11|4-5|7-10|13,20|14|15-19';
 </script>
 
 <RegistrationCodeSlide

@@ -15,7 +15,7 @@ def create_registration_options(
         rp_id=rp.id,  # domain name (e.g. "krabsvault.com")
         rp_name=rp.name,  # human-readable name
         user_name=user.username,
-        user_id=user.user_handle,  # random opaque identifier for ceremony
+        user_id=user.user_handle,  # random opaque identifier for the account
         user_display_name=user.display_name,
         exclude_credentials=existing_credentials,  # No creation if passkey exists
         authenticator_selection=AuthenticatorSelectionCriteria(
