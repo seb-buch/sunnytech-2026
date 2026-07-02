@@ -56,6 +56,7 @@
 		from '$lib/webauthn/AuthenticationOptionsCreatedSlide.svelte';
 	import AuthenticationPasskeyRetrievedSlide
 		from '$lib/webauthn/AuthenticationPasskeyRetrievedSlide.svelte';
+	import IntroPasskeySlide from '$lib/IntroPasskeySlide.svelte';
 </script>
 
 <svelte:head>
@@ -64,6 +65,8 @@
 
 <Presentation>
 	<TitleSlide />
+
+	<IntroPasskeySlide/>
 
 	<SpongeBobTransitionSlide />
 
