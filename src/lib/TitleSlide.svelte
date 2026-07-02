@@ -38,8 +38,8 @@
 		flex-direction: column;
 		justify-content: end;
 		align-items: center;
-		background: #f1f5f8bb;
-		backdrop-filter: blur(10px);
+		background: #f1f5f899;
+		backdrop-filter: blur(3px);
 		border-radius: 10px;
 		padding: 20px;
 		box-sizing: border-box;
