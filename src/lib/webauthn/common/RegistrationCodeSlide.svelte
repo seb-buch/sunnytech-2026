@@ -74,15 +74,15 @@
 
 	<div class="flow-diagram-container">
 		<FlowDiagram useFragment={false} {flowDiagram} diagramStyle={{ stepHeight: 38 }} />
-		{#if colMove.indexOf("-") > 0}
+		{#if colMove.indexOf('-') > 0}
 			<div class="fragment custom pointer row-{rowID} col{colMove}">
-			<i class="fa fa-2x fa-location-dot"></i>
-		</div>
-			{:else }
+				<i class="fa fa-2x fa-location-dot"></i>
+			</div>
+		{:else}
 			<div class="pointer row-{rowID} col{colMove}">
 				<i class="fa fa-2x fa-location-dot"></i>
 			</div>
-			{/if}
+		{/if}
 	</div>
 	<CodeExample {highlightedLines} {description} {location}>
 		{codeSnippet}

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import snippetExample from './code/authentication-options.jsonc?raw';
-	import RegistrationCodeSlide from '$lib/webauthn/common/RegistrationCodeSlide.svelte';
+	import AuthenticationCodeSlide from '$lib/webauthn/common/AuthenticationCodeSlide.svelte';
 
 	const description = 'Les options d\'authentification';
 	const location = 'browser';
@@ -9,7 +9,7 @@
 	const highlightedLines = '';
 </script>
 
-<RegistrationCodeSlide
+<AuthenticationCodeSlide
 	codeSnippet={snippetExample}
 	{description}
 	{highlightedLines}

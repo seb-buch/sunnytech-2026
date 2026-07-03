@@ -42,7 +42,7 @@
 		description?: string;
 		location?: 'server' | 'browser';
 		rowID?: number;
-		colMove?: '1-2' | '2-1' | '2-3' | '3-2';
+		colMove?: '1-2' | '2-1' | '2-3' | '3-2' | '2' | '3';
 	};
 
 	const {
@@ -55,10 +55,12 @@
 		colMove = '2-3'
 	}: Props = $props();
 
+	const randomSuffix = Math.random().toString(36).substring(2, 15);
+
 	const flowDiagram = {
 		// eslint-disable-next-line svelte/no-unused-svelte-ignore
 		// svelte-ignore state_referenced_locally
-		id: `authentication-flow-creation-${rowID}-${colMove}`,
+		id: `authentication-flow-creation-${rowID}-${colMove}-${randomSuffix}`,
 		// eslint-disable-next-line svelte/no-unused-svelte-ignore
 		// svelte-ignore state_referenced_locally
 		title: description,
@@ -72,9 +74,15 @@
 
 	<div class="flow-diagram-container">
 		<FlowDiagram useFragment={false} {flowDiagram} diagramStyle={{ stepHeight: 40 }} />
-		<div class="fragment custom pointer row-{rowID} col{colMove}">
-			<i class="fa fa-2x fa-location-dot"></i>
-		</div>
+		{#if colMove.indexOf('-') > 0}
+			<div class="fragment custom pointer row-{rowID} col{colMove}">
+				<i class="fa fa-2x fa-location-dot"></i>
+			</div>
+		{:else}
+			<div class="pointer row-{rowID} col{colMove}">
+				<i class="fa fa-2x fa-location-dot"></i>
+			</div>
+		{/if}
 	</div>
 	<CodeExample {highlightedLines} {description} {location}>
 		{codeSnippet}

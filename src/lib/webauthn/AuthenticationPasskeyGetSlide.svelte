@@ -6,7 +6,7 @@
 	const location = 'browser';
 	const rowID = 2;
 	const colMove = '3-2';
-	const highlightedLines = '';
+	const highlightedLines = '|1-3,11|4-5|7-10|13,20|14|15-19';
 </script>
 
 <AuthenticationCodeSlide

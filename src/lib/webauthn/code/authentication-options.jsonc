@@ -1,6 +1,6 @@
 {
   "challenge": "yoyZEGZPzdkoF3nhEswcoLLTgsqnHx4Am4D5m7NZ7vD_2L7nqqlQ3v3Uy7cfGukdid5sG8Vki2AERndVmpukHg",
-  "timeout": 60000,
+  "timeout": 60000, // UX hint to complete the operation in 60 seconds
   "rpId": "krabsvault.com",
   "allowCredentials": [],
   "userVerification": "preferred"

@@ -6,7 +6,7 @@
 	const location = 'browser';
 	const rowID = 2;
 	const colMove = '3-2';
-	const highlightedLines = '2-5|6-10|11|12-17|18|19-24|25-29|30';
+	const highlightedLines = '|2-5|6-10|11|12-17|18|19-24|25-29|30';
 </script>
 
 <RegistrationCodeSlide

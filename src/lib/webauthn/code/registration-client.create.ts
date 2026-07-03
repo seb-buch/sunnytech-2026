@@ -12,7 +12,7 @@ async function createPasskeyFromRaw(
 
 async function fetchVerifyRegistration(credential: PublicKeyCredential): Promise<Response> {
 	const serialized = credential.toJSON(); // Baseline 2025; May throw!
-	return fetch('https://krabsvault.com/api/verify-options', {
+	return fetch('https://krabsvault.com/api/verify-creation', {
 		method: 'POST',
 		headers: { 'Content-Type': 'application/json' },
 		body: JSON.stringify(serialized)
